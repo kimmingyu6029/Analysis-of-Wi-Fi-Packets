@@ -1,0 +1,4 @@
+﻿"activity","trials","mean_mbps","mean_packet_count","mean_packet_bytes","mean_packet_size_bytes","total_retransmissions","mean_retransmission_rate_percent","mean_tcp_ack_rtt_ms"
+"web_browsing_simulation","3","1.4285","1051","1143346.33","1087.89","5","0.1584","6.152"
+"video_1080p_simulation","3","4.9042","4176.33","5330701.67","1279.3","376","2.8722","9.794"
+"file_download","3","72.3971","4496.67","5463099","1215.74","1614","11.825","9.486"

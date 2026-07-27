@@ -1,0 +1,4 @@
+activity,trials,mean_mbps,min_mbps,max_mbps,mean_duration_seconds
+web_browsing_simulation,3,1.4096,1.3584,1.4423,5.6791
+video_1080p_simulation,3,4.9201,4.9054,4.9316,8.1299
+file_download,3,71.8287,67.6511,75.6976,0.5581
